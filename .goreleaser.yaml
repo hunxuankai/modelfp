@@ -40,14 +40,14 @@ changelog:
       - "^Merge pull request"
       - "^Merge branch"
   groups:
-    - title: "Features"
+    - title: "新功能"
       regexp: '^.*?feat(\([[:word:]]+\))??!?:.+$'
       order: 0
-    - title: "Bug Fixes"
+    - title: "问题修复"
       regexp: '^.*?fix(\([[:word:]]+\))??!?:.+$'
       order: 1
-    - title: "Documentation"
+    - title: "文档更新"
       regexp: '^.*?docs(\([[:word:]]+\))??!?:.+$'
       order: 2
-    - title: "Others"
+    - title: "其他变更"
       order: 999

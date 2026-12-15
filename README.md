@@ -21,10 +21,11 @@ go install github.com/hunxuankai/modelfp/cmd/modelfp@latest
 日常使用记住这几条命令就够了：
 
 ```bash
-# 1. 列出本机所有 Codex Profile
-modelfp -L
+# 1. 检测 Codex 默认配置（~/.codex/config.toml 当前供应商）
+modelfp codex
 
-# 2. 检测指定 Codex Profile
+# 2. 列出本机所有 Codex Profile，并检测指定 Profile
+modelfp -L
 modelfp -P my-provider
 
 # 3. 批量对比多个 Codex Profile，或一次检测全部
