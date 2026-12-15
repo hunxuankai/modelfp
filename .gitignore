@@ -1,0 +1,7 @@
+/modelfp
+/modelfp.exe
+/dist/
+*.exe.old
+*.test
+*.out
+.DS_Store
